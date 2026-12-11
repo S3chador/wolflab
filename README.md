@@ -1,1 +1,2 @@
-# wolflab
+# WolfLab
+Upload the contents of this folder to the repository root. To add a resource, upload its HTML into applications/elementary, applications/middle or applications/high and add an entry to catalog.js using the existing entries as examples. The three descriptions are English, Spanish and Portuguese. Art options: code, memory, mirror. Original applications are unchanged. Review school branding and distribution permissions before public sharing.
